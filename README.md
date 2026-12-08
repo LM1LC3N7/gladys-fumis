@@ -110,3 +110,5 @@ Apache-2.0 (see [LICENSE](LICENSE)); the ported logic is MIT (python-fumis),
 see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Fumis, WiRCU and the
 stove brands are trademarks of their owners; this project is not affiliated
 with them.
+
+Fumis and its logo are trademarks of ATech d.o.o.. This integration is unofficial and is not affiliated with, endorsed or sponsored by ATech d.o.o..

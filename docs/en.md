@@ -149,3 +149,5 @@ shows the status and the time left.
 
 Fumis, WiRCU, Austroflamm, Haas+Sohn and Westfeuer are trademarks of their
 owners; this project is not affiliated with Fumis nor with these makers.
+
+Fumis and its logo are trademarks of ATech d.o.o.. This integration is unofficial and is not affiliated with, endorsed or sponsored by ATech d.o.o..

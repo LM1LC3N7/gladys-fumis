@@ -160,3 +160,5 @@ temps restant.
 
 Fumis, WiRCU, Austroflamm, Haas+Sohn et Westfeuer sont des marques de leurs
 propriétaires ; ce projet est sans lien avec Fumis et avec ces fabricants.
+
+Fumis et son logo sont des marques d'ATech d.o.o.. Cette intégration est non officielle, sans lien avec ATech d.o.o. ni approuvée par ATech d.o.o..

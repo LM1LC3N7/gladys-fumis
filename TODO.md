@@ -244,3 +244,4 @@ first, with real feedback, is the safe order (as gladys-oekofen).
   through ESLint) in the lockfile; `npm audit --omit=dev` finds nothing.
 - **Cover**: `cover.png` 800×534 generated in plain Node
   (`_ref/make-cover-fumis.mjs`, no dependency).
+- 2026-12-08 — Logo: permitted; https://www.fumis.solutions/ header logo (image_692.png, served by the site's own shop CDN cdn.myshopamine.com, also declared as the Organization logo in the site's structured data; copied as is to assets/logo.png); terms https://www.fumis.solutions/support/terms-conditions/general-terms-conditions have no logo clause; holder read in the site's structured data (LocalBusiness): ATech d.o.o.
