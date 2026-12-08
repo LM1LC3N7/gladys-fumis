@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.4] - 2026-12-08
+
 ### Changed
 
 - Cover: the official logo of Fumis (with its trademark notice)
@@ -66,7 +68,8 @@ the notes of the version's GitHub Release.
 - An error envelope (`{"code": 401}` or `404`) sent with a 200 is handled as
   that status.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-fumis/compare/v0.1.3...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-fumis/compare/v0.1.4...HEAD
+[0.1.4]: https://github.com/LM1LC3N7/gladys-fumis/compare/v0.1.3...v0.1.4
 [0.1.3]: https://github.com/LM1LC3N7/gladys-fumis/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-fumis/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-fumis/releases/tag/v0.1.1
